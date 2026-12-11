@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 10</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            overflow: hidden;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        .label {
+            position: fixed;
+            bottom: 12px;
+            color: white;
+            background: #222;
+            padding: 6px 10px;
+            font-family: sans-serif;
+            pointer-events: none;
+        }
+
+        #srgb-label { left: 12px; }
+        #linear-label { left: calc(50% + 12px); }
+    </style>
+</head>
+<body>
+    <div class="label" id="srgb-label">sRGB</div>
+    <div class="label" id="linear-label">Linear sRGB</div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
